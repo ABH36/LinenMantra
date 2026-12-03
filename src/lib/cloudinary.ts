@@ -7,9 +7,11 @@ export const CLD = {
     banner:     `${I}/linen-mantra/hero/herobanner.png`,
     banner1:    `${I}/linen-mantra/hero/herobanner1.png`,
     banner2:    `${I}/linen-mantra/hero/herobanner2.jpg`,
+    banner3:    `${I}/v1796278132/linen-mantra/hero/herobanner3.jpg`,
     bannerMob:  `${I}/linen-mantra/hero/herobannermob.png`,
     banner1Mob: `${I}/linen-mantra/hero/herobanner1mob.png`,
     banner2Mob: `${I}/linen-mantra/hero/herobanner2mob.png`,
+    banner3Mob: `${I}/linen-mantra/hero/herobanner3mob.png`,
   },
   about: {
     heroBanner:  `${I}/linen-mantra/about/aboutherobanner.png`,

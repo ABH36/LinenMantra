@@ -78,6 +78,18 @@ const SLIDES: SlideData[] = [
     large:          true,
     flourish:       true,
   },
+  {
+    id:          3,
+    image:       CLD.hero.banner3,
+    mobileImage: CLD.hero.banner3Mob,
+    alt:         "Folded stack of yarn-dyed checked, striped and solid pure linen fabrics in terracotta, olive, denim blue and natural tones",
+    h1:          "One Fabric",
+    h1Color:     FOREST,
+    h2:          "Endless Expressions.",
+    h2Color:     TERRA,
+    large:       true,
+    flourish:    true,
+  },
 ];
 
 const TOTAL       = SLIDES.length;
